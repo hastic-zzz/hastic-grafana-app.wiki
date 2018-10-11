@@ -1,6 +1,6 @@
 ### Installation
-* [From source](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Installation-from-source)
 * [Linux](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Installation-on-linux)
+* [From source](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Installation-from-source)
 
 ### Usage
 * [How to use](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Usage)
