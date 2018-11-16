@@ -10,4 +10,4 @@ Please visit [hastic-server wiki](https://github.com/hastic/hastic-server/wiki) 
 
 * Install server
 * Install panel
-* Connect Grafana to sever 
+* Connect Grafana to server 
