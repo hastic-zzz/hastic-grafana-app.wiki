@@ -1,3 +1,15 @@
+### [0.2.4] - 2018-11-19
+> Supports only hastic-server of versions **0.2.3-alpha or greater**
+#### Added
+- Info tab #61 
+
+#### Changed
+- "Server is offline" error instead of "Unexpected error" #48
+
+#### Fixed
+- Deleted segments are always visible #76
+- Error: cannot read property 'properties' of undefined #81
+
 ### [0.2.3] - 2018-09-27
 > Supports only hastic-server of versions **0.2.3-alpha or greater**
 #### Added
