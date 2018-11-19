@@ -1,14 +1,14 @@
 ### [0.2.4] - 2018-11-19
 > Supports only hastic-server of versions **0.2.3-alpha or greater**
 #### Added
-- Info tab #61 
+- Info tab [#61](https://github.com/hastic/hastic-grafana-graph-panel/issues/61)
 
 #### Changed
-- "Server is offline" error instead of "Unexpected error" #48
+- "Server is offline" error instead of "Unexpected error" [#48](https://github.com/hastic/hastic-grafana-graph-panel/issues/48)
 
 #### Fixed
-- Deleted segments are always visible #76
-- Error: cannot read property 'properties' of undefined #81
+- Deleted segments are always visible [#76](https://github.com/hastic/hastic-grafana-graph-panel/issues/76)
+- Error: cannot read property 'properties' of undefined [#81](https://github.com/hastic/hastic-grafana-graph-panel/issues/81)
 
 ### [0.2.3] - 2018-09-27
 > Supports only hastic-server of versions **0.2.3-alpha or greater**
