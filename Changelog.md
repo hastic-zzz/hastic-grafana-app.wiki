@@ -1,10 +1,8 @@
 ### [0.2.5] - 2018-12-03
-#### Added
-- Zombie status check [#94](https://github.com/hastic/hastic-grafana-graph-panel/issues/94)
-
 #### Fixed
 - Not sent request to hastic-server on deletion [#96](https://github.com/hastic/hastic-grafana-graph-panel/issues/96)
 - HASTIC_SERVER_URL with slash in the end doesn't work [#93](https://github.com/hastic/hastic-grafana-graph-panel/issues/93)
+- Analytic unit zombie status on deletion [#94](https://github.com/hastic/hastic-grafana-graph-panel/issues/94)
 
 ### [0.2.4] - 2018-11-19
 > Supports only hastic-server of versions **0.2.3-alpha or greater**
