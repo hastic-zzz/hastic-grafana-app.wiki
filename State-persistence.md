@@ -1,4 +1,11 @@
-After implementing https://github.com/hastic/hastic-grafana-graph-panel/issues/64 everything connected to analytics is stored on `hastic-server`.
+`Save` button doesn't affect analytics state.
+
+We did it because work with analytics state was confusing. For example:
+- when you create analytic unit but don't save dashboard - it disappears
+- when you create segments and don't save dashboard - they stay saved
+
+Now everything connected to analytics is stored on `hastic-server`.
+Thus, you cannot cancel anything just refreshing the page. You should do the reverse action.
 
 Analytics state is associated with a panel URL (e.g. `http://localhost:3000/d/gKmjfNAmk/hastic?panelId=2`) which is unique for every panel.
 
@@ -23,4 +30,3 @@ Analytics state example:
   ]
 }
 ```
-Thus, everything you do cannot be canceled. It will immediately be stored on server
