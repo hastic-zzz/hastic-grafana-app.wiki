@@ -5,7 +5,7 @@ We did it because work with analytics state was confusing. For example:
 - when you create segments and don't save the dashboard - they stay saved
 
 Now everything connected to analytics is stored on `hastic-server`.
-Thus, you cannot cancel anything just refreshing the page. You should do the reverse action.
+Thus, you cannot cancel anything just by refreshing the page. You should do the reverse action.
 
 Analytics state is associated with a panel URL (e.g. `http://localhost:3000/d/gKmjfNAmk/hastic?panelId=2`) which is unique for every panel.
 
