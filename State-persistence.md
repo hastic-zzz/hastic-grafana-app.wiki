@@ -1,4 +1,4 @@
-`Save` button doesn't affect analytics state.
+Grafana`s `Save` button for save dashboard doesn't affect analytics state: everything what is in `Analytics` tab and all your [labelings](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Usage/_edit#label-your-data).
 
 We did it because work with analytics state was confusing. For example:
 - when you create analytic unit but don't save dashboard - it disappears
