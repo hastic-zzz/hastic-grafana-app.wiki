@@ -13,7 +13,7 @@
   - Push `Add an Anomaly Type` button
   - Set name of the anomaly and choose a pattern type
   - Press `create`
-## Label your data:
+## Label your data
   - Click button with chart icon
   - Highlight anomalies on graph holding `Ctrl` button on Windows or `Cmd` on Mac
   - When you have finished labeling - click the button with the chart icon once more. `saving...` status should appear.
