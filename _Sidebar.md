@@ -4,6 +4,7 @@
 
 ### Usage
 * [How to use](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Usage)
+* [Webhooks](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Webhooks)
 
 ### Development
 
