@@ -1,3 +1,10 @@
+### [0.2.6] - Not released yet
+#### Added
+- Alerting web hooks tab hastic version [#101](https://github.com/hastic/hastic-grafana-graph-panel/issues/101)
+
+#### Changed
+- Remove built in alerting [#100](https://github.com/hastic/hastic-grafana-graph-panel/issues/100)
+
 ### [0.2.5] - 2018-12-03
 #### Fixed
 - Not sent request to hastic-server on deletion [#96](https://github.com/hastic/hastic-grafana-graph-panel/issues/96)
