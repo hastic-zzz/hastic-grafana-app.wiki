@@ -1,0 +1,1 @@
+Webhooks tabs allows to edit [Webhooks](https://github.com/hastic/hastic-server/wiki/Webhooks) config on server
