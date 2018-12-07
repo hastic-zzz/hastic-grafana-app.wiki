@@ -1,4 +1,4 @@
-### [0.2.6] - Not released yet
+### [0.2.6] - 2018-12-07
 #### Added
 - Alerting web hooks tab hastic version [#101](https://github.com/hastic/hastic-grafana-graph-panel/issues/101)
 
