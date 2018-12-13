@@ -23,3 +23,5 @@
  this icon means that the anomaly was marked by the server
 - ![image](https://user-images.githubusercontent.com/22073083/46791921-ca4b3300-cd4a-11e8-8569-f1d698ac7503.png)
  this icon means that the anomaly was marked by the user
+
+Please note that hastic-panel doesn't use Grafana`s saving mechanism, [learn more why](https://github.com/hastic/hastic-grafana-graph-panel/wiki/State-persistence).
