@@ -2,6 +2,7 @@
 #### Added
 
 #### Changed
+- Transforming from `hastic-grafana-graph-panel` to `hastic-grafana-app`
 
 #### Fixed
 
