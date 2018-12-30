@@ -1,3 +1,6 @@
+There are two types of analytic units: patterns and basic threshold.
+
+## Creation
 - Navigate to `Analytics tab`
   - Push `Add an Anomaly Type` button
   - Set name of the anomaly and choose a pattern type
