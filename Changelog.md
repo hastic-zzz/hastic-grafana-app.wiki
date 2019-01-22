@@ -1,8 +1,12 @@
 ### [0.2.7] - not released yet
 #### Added
+- Help section to Analytics tab [#62](https://github.com/hastic/hastic-grafana-graph-panel/issues/62)
+- Different detectors (pattern / threshold) support [#111](https://github.com/hastic/hastic-grafana-graph-panel/issues/111), [#113](https://github.com/hastic/hastic-grafana-graph-panel/issues/113)
 
 #### Changed
 - Transforming from `hastic-grafana-graph-panel` to `hastic-grafana-app`
+- Send metric configuration after labeling [#121](https://github.com/hastic/hastic-grafana-graph-panel/issues/121)
+- Get analytic unit types from server [#112](https://github.com/hastic/hastic-grafana-graph-panel/issues/112)
 
 #### Fixed
 
