@@ -1,6 +1,6 @@
 ### [0.2.8] - not released yet
 #### Changed
-- Supports only version >= 5.4
+- Supports only version >= 5.4 because of [#137](https://github.com/hastic/hastic-grafana-app/issues/137)
 
 ### [0.2.7] - 2019-01-22
 #### Added
