@@ -1,3 +1,7 @@
+### [0.2.8] - not released yet
+#### Changed
+- Supports only version >= 5.4
+
 ### [0.2.7] - 2019-01-22
 #### Added
 - Help section to Analytics tab [#62](https://github.com/hastic/hastic-grafana-graph-panel/issues/62)
