@@ -3,7 +3,7 @@
 * [From source](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Installation-from-source)
 
 ### Usage
-* [Basics](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Usage)
+* [Basics](https://github.com/hastic/hastic-grafana-app/wiki/Getting-started)
 * [Analytic Units](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Analytic-units)
 * [Webhooks](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Webhooks)
 
