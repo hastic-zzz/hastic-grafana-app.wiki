@@ -1,6 +1,6 @@
-[hastic-server](https://github.com/hastic/hastic-server/wiki) should be running in order to use anomaly detection.
+[hastic-server](https://github.com/hastic/hastic-server/wiki) should work
 
-- Open new dasboard where you want to see Hastic panel
+- Open new dashboard where you want to see Hastic panel
 - Open Dashboard `Settings` (top right corner) and then navigate to `Variables` 
 - Add new [variable](http://docs.grafana.org/reference/templating/#variable-types) 
   - set `type` to `Constant`
