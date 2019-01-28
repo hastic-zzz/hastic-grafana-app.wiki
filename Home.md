@@ -1,6 +1,6 @@
-Welcome to the hastic-grafana-graph-panel wiki!
+Welcome to the hastic-grafana-app wiki!
 
-# [FAQ](https://github.com/hastic/hastic-grafana-graph-panel/wiki/FAQ)
+# [FAQ](https://github.com/hastic/hastic-grafana-app/wiki/FAQ)
 
 #### hastic-server is essential for hastic-grafana-app to work.
 
