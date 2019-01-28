@@ -1,4 +1,6 @@
 ### [0.2.8] - not released yet
+#### Fixed
+- Not working "delete" with multi hastic panels [128](https://github.com/hastic/hastic-grafana-app/issues/128)
 #### Changed
 - Minimum version >= 5.4.0 because of [#137](https://github.com/hastic/hastic-grafana-app/issues/137)
 
