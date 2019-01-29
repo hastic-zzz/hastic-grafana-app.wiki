@@ -1,6 +1,6 @@
-- Navigate to /plugins directory in either: 
-  - `<GRAFANA_PATH>/data` (when installed from tarball or source) 
-  - or `/var/lib/grafana` (when installed from `.deb`/`.rpm` package)
+- Navigate to either: 
+  - `<GRAFANA_PATH>/data/plugins` (when installed from tarball or source) 
+  - or `/var/lib/grafana/plugins` (when installed from `.deb`/`.rpm` package)
 
 - Download hastic graph panel
 ```
