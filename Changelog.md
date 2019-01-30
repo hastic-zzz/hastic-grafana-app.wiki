@@ -7,6 +7,7 @@
 - Threshold value not saving [#131](https://github.com/hastic/hastic-grafana-app/issues/131)
 - Panel not working at relative path [#135](https://github.com/hastic/hastic-grafana-app/issues/135)
 - Deprecated AlertSrv in newer Grafana version (5.4+) [#137](https://github.com/hastic/hastic-grafana-app/issues/137)
+- Table legend is not shown [#149](https://github.com/hastic/hastic-grafana-app/issues/149)
 #### Changed
 - Webhooks tab header without analytic units [#122](https://github.com/hastic/hastic-grafana-app/issues/122)
 
