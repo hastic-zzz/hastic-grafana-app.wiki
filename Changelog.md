@@ -1,8 +1,15 @@
 ### [0.2.8] - not released yet
+#### Added
+- No data threshold [134](https://github.com/hastic/hastic-grafana-app/issues/134)
+- Show analytic unit Id [74](https://github.com/hastic/hastic-grafana-app/issues/74)
 #### Fixed
 - Not working "delete" with multi hastic panels [128](https://github.com/hastic/hastic-grafana-app/issues/128)
+- Threshold value not saving [131](https://github.com/hastic/hastic-grafana-app/issues/131)
+- Panel not working at relative path [135](https://github.com/hastic/hastic-grafana-app/issues/135)
+- Deprecated AlertSrv in newer Grafana version (5.4+) [137](https://github.com/hastic/hastic-grafana-app/issues/137)
 #### Changed
 - Minimum version >= 5.4.0 because of [#137](https://github.com/hastic/hastic-grafana-app/issues/137)
+- Webhooks tab header without analytic units [122](https://github.com/hastic/hastic-grafana-app/issues/122)
 
 ### [0.2.7] - 2019-01-22
 #### Added
