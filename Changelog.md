@@ -10,6 +10,7 @@
 - Table legend is not shown [#149](https://github.com/hastic/hastic-grafana-app/issues/149)
 #### Changed
 - Webhooks tab header without analytic units [#122](https://github.com/hastic/hastic-grafana-app/issues/122)
+- Plugin type changed from "Panel" to "Application" [#99](https://github.com/hastic/hastic-grafana-app/issues/99)
 
 ### [0.2.7] - 2019-01-22
 #### Added
