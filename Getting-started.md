@@ -11,12 +11,22 @@
 
 ![image](https://user-images.githubusercontent.com/22073083/52333027-3e51cb00-2a0d-11e9-8648-ab9b29069d68.png)
 
-- Create new dashboard in Grafana and add `Hastic graph` panel
+- Create new dashboard in Grafana 
+
+![image](https://user-images.githubusercontent.com/22073083/52334325-7575ab80-2a10-11e9-89df-0d8ec9d394b2.png)
+
+- Add `Hastic graph` panel
 
 ![image](https://user-images.githubusercontent.com/22073083/52333109-6b9e7900-2a0d-11e9-9829-e21a742bc025.png)
 
 - Open panel edit mode (click `panel title` menu or press "e" hotkey)
+
+![image](https://user-images.githubusercontent.com/22073083/52334395-a2c25980-2a10-11e9-8789-9fb44fc3098b.png)
+
 - Navigate to `Metrics` tab. Set metrics. Only one metric supported
+
+![image](https://user-images.githubusercontent.com/22073083/52334446-c1c0eb80-2a10-11e9-82ac-89e9d1a0a4d8.png)
+
 
 Read next: [Analytic Units](https://github.com/hastic/hastic-grafana-app/wiki/Analytic-units)
 
