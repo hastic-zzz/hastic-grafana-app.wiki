@@ -11,6 +11,7 @@
 #### Changed
 - Webhooks tab header without analytic units [#122](https://github.com/hastic/hastic-grafana-app/issues/122)
 - Plugin type changed from "Panel" to "Application" [#99](https://github.com/hastic/hastic-grafana-app/issues/99)
+- Move HASTIC_SERVER_URL to app config [#156](https://github.com/hastic/hastic-grafana-app/issues/156)
 
 ### [0.2.7] - 2019-01-22
 #### Added
