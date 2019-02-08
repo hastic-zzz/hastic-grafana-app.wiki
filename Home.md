@@ -1,13 +1,7 @@
-Welcome to the hastic-grafana-app wiki!
-
-# [FAQ](https://github.com/hastic/hastic-grafana-app/wiki/FAQ)
+## Topics:
+* ### [Getting Started](https://github.com/hastic/hastic-grafana-app/wiki/Getting-started)
+* ### [FAQ](https://github.com/hastic/hastic-grafana-app/wiki/FAQ)
 
 #### hastic-server is essential for hastic-grafana-app to work.
 
 Please visit [hastic-server wiki](https://github.com/hastic/hastic-server/wiki) for installation and usage guides.
-
-# Getting started
-
-* Install server
-* Install panel
-* Connect Grafana to server 
