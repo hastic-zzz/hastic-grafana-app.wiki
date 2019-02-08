@@ -11,8 +11,6 @@
 - Table legend is not shown [#149](https://github.com/hastic/hastic-grafana-app/issues/149)
 - TypeError: Cannot read property 'timeSrv' of undefined [#170](https://github.com/hastic/hastic-grafana-app/issues/170)
 - Hastic server at "" is not available [#166](https://github.com/hastic/hastic-grafana-app/issues/166)
-- Active labeling is hidden [#164](https://github.com/hastic/hastic-grafana-app/issues/164)
-- Wrong tabs and tab contents [#162](https://github.com/hastic/hastic-grafana-app/issues/162)
 #### Changed
 - Webhooks tab header without analytic units [#122](https://github.com/hastic/hastic-grafana-app/issues/122)
 - Plugin type changed from "Panel" to "Application" [#99](https://github.com/hastic/hastic-grafana-app/issues/99)
