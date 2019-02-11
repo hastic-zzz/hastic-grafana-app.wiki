@@ -1,4 +1,5 @@
 ## Topics:
+* ### [Installation](https://github.com/hastic/hastic-grafana-app/wiki/Installation-on-linux)
 * ### [Getting Started](https://github.com/hastic/hastic-grafana-app/wiki/Getting-started)
 * ### [FAQ](https://github.com/hastic/hastic-grafana-app/wiki/FAQ)
 
