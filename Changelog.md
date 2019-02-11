@@ -1,4 +1,4 @@
-### [0.2.8] - not released yet
+### [0.2.8] - 2019-02-11
 #### Added
 - `No data` threshold [#134](https://github.com/hastic/hastic-grafana-app/issues/134)
 - Show analytic unit Id [#74](https://github.com/hastic/hastic-grafana-app/issues/74)
@@ -15,6 +15,7 @@
 - Webhooks tab header without analytic units [#122](https://github.com/hastic/hastic-grafana-app/issues/122)
 - Plugin type changed from "Panel" to "Application" [#99](https://github.com/hastic/hastic-grafana-app/issues/99)
 - Move HASTIC_SERVER_URL to app config [#156](https://github.com/hastic/hastic-grafana-app/issues/156)
+- Necessary double button push for entering delete mode [#173](https://github.com/hastic/hastic-grafana-app/issues/173)
 
 ### [0.2.7] - 2019-01-22
 #### Added
