@@ -50,7 +50,7 @@ There are two types of analytic units: patterns and basic threshold.
 
 - To `unlabel` or `delete` specific segments from the graph you need to:
     - Enter `labeling` mode (described above)
-    - Pressing the `D` key twice on your keyboard will enable ![image](https://user-images.githubusercontent.com/22073083/52722880-8a78ae80-2fbd-11e9-92bd-8cdef75a1e0a.png) (deleting) mode
+    - Pressing the `D` key on your keyboard will enable ![image](https://user-images.githubusercontent.com/22073083/52722880-8a78ae80-2fbd-11e9-92bd-8cdef75a1e0a.png) (deleting) mode
     
 
     - Hold down `Ctrl` button on Windows or `Cmd` on Mac and drag the cursor while holding down `left mouse button` to label patterns for deletion.
