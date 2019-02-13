@@ -33,12 +33,17 @@ There are two types of analytic units: patterns and basic threshold.
   - Click the button with the ![image](https://user-images.githubusercontent.com/22073083/52721912-b4c96c80-2fbb-11e9-8c88-bbf9a7f510fe.png) (chart) icon
   - Hold down `Ctrl` button on Windows or `Cmd` on Mac and drag the cursor while holding down `left mouse button` to label patterns on your data.
 
-    ![Labeling in progress](https://user-images.githubusercontent.com/22073083/52722142-18539a00-2fbc-11e9-920d-478775aff442.png)
-    ![one labeled segment](https://user-images.githubusercontent.com/22073083/52722218-433dee00-2fbc-11e9-923b-755c6218c8dc.png)
+    
+    ![labelin in progress](https://user-images.githubusercontent.com/22073083/52726470-4d63ea80-2fc4-11e9-8daf-e91a2b2c105f.png)
 
-  - When you have finished labeling - click the button with the chart icon once more. `Pending` status should appear.
+    ![one labeled segment](https://user-images.githubusercontent.com/22073083/52726537-6bc9e600-2fc4-11e9-8fff-1685d0b66918.png)
+
+  - When you have finished labeling - click the button with the chart icon once more. 
+    - ![image](https://user-images.githubusercontent.com/22073083/52725859-0cb7a180-2fc3-11e9-99f7-bba9ab9ba317.png) (Pending) status indicates that Hastic is downloading the dataset.
+    - ![image](https://user-images.githubusercontent.com/22073083/52726112-8ea7ca80-2fc3-11e9-9c0c-5940ea7ca581.png) (Learning) status indicates that Hastic is learning and detecting based on labeled segments
 - The patterns should become labeled in your graph soon
-    ![image](https://user-images.githubusercontent.com/22073083/52722561-ee4ea780-2fbc-11e9-94c6-07cbb5dcf53f.png)
+    ![image](https://user-images.githubusercontent.com/22073083/52726660-a9c70a00-2fc4-11e9-844b-d3ad88301e39.png)
+
 
     - Segments labeled with chosen color and with thick black borders - are labeled by the user.
     - Segments without thick black border are detected by Hastic.
