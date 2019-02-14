@@ -31,4 +31,4 @@
 Read next: [Analytic Units](https://github.com/hastic/hastic-grafana-app/wiki/Analytic-units)
 
 
-Please note that hastic-panel doesn't use Grafana`s saving mechanism from v0.2.7, [learn more why](https://github.com/hastic/hastic-grafana-graph-panel/wiki/State-persistence).
+Please note that hastic-panel won't use Grafana`s saving mechanism from v0.3.0(?), [learn more why](https://github.com/hastic/hastic-grafana-graph-panel/wiki/State-persistence).
