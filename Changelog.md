@@ -1,3 +1,13 @@
+### [0.3.0] - Not yet released
+#### Fixed
+- Null selected analytics unit after selection [#174](https://github.com/hastic/hastic-grafana-app/issues/174)
+- Active "delete" segment is hidden [#175](https://github.com/hastic/hastic-grafana-app/issues/175)
+- Labeled segment is created on deletion [#184](https://github.com/hastic/hastic-grafana-app/issues/184)
+#### Changed
+- Rename to corpglory-hastic-app [#178](https://github.com/hastic/hastic-grafana-app/issues/178)
+- Change deleted segment color to #00f0ff [#181](https://github.com/hastic/hastic-grafana-app/issues/181)
+- Always show deleted segments[#183](https://github.com/hastic/hastic-grafana-app/issues/183)
+
 ### [0.2.8] - 2019-02-11
 #### Added
 - `No data` threshold [#134](https://github.com/hastic/hastic-grafana-app/issues/134)
