@@ -8,6 +8,7 @@
 - Labeled segment is created on deletion [#184](https://github.com/hastic/hastic-grafana-app/issues/184)
 - Hastic URL doesn't update [#172](https://github.com/hastic/hastic-grafana-app/issues/172)
 - Threshold detection runs on creation [#177](https://github.com/hastic/hastic-grafana-app/issues/177)
+- this.range is undefined [#191](https://github.com/hastic/hastic-grafana-app/issues/191)
 
 #### Changed
 - Rename to `corpglory-hastic-app` [#178](https://github.com/hastic/hastic-grafana-app/issues/178)
