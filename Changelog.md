@@ -1,18 +1,25 @@
 ### [0.3.0] - Not yet released
+#### Added
+- Choose deleted segment color [#182](https://github.com/hastic/hastic-grafana-app/issues/182) 
+- Unlabeled segments [#187](https://github.com/hastic/hastic-grafana-app/issues/187) 
+
 #### Fixed
-- Null selected analytics unit after selection [#174](https://github.com/hastic/hastic-grafana-app/issues/174)
-- Active "delete" segment is hidden [#175](https://github.com/hastic/hastic-grafana-app/issues/175)
+- Panel doesn't work at relative path [#135](https://github.com/hastic/hastic-grafana-app/issues/135) 
 - Labeled segment is created on deletion [#184](https://github.com/hastic/hastic-grafana-app/issues/184)
+
 #### Changed
-- Rename to corpglory-hastic-app [#178](https://github.com/hastic/hastic-grafana-app/issues/178)
+- Rename to `corpglory-hastic-app` [#178](https://github.com/hastic/hastic-grafana-app/issues/178)
 - Change deleted segment color to #00f0ff [#181](https://github.com/hastic/hastic-grafana-app/issues/181)
-- Always show deleted segments[#183](https://github.com/hastic/hastic-grafana-app/issues/183)
+- Always show deleted segments [#183](https://github.com/hastic/hastic-grafana-app/issues/183)
 
 ### [0.2.8] - 2019-02-11
 #### Added
 - `No data` threshold [#134](https://github.com/hastic/hastic-grafana-app/issues/134)
 - Show analytic unit Id [#74](https://github.com/hastic/hastic-grafana-app/issues/74)
 - Threshold change button [#161](https://github.com/hastic/hastic-grafana-app/issues/161)
+- Null selected analytics unit after selection [#174](https://github.com/hastic/hastic-grafana-app/issues/174)
+- Active "delete" segment is hidden [#175](https://github.com/hastic/hastic-grafana-app/issues/175)
+
 #### Fixed
 - Not working "delete" with multiple hastic panels [#128](https://github.com/hastic/hastic-grafana-app/issues/128)
 - Threshold value not saving [#131](https://github.com/hastic/hastic-grafana-app/issues/131)
@@ -21,6 +28,7 @@
 - Table legend is not shown [#149](https://github.com/hastic/hastic-grafana-app/issues/149)
 - TypeError: Cannot read property 'timeSrv' of undefined [#170](https://github.com/hastic/hastic-grafana-app/issues/170)
 - Hastic server at "" is not available [#166](https://github.com/hastic/hastic-grafana-app/issues/166)
+
 #### Changed
 - Webhooks tab header without analytic units [#122](https://github.com/hastic/hastic-grafana-app/issues/122)
 - Plugin type changed from "Panel" to "Application" [#99](https://github.com/hastic/hastic-grafana-app/issues/99)
@@ -28,6 +36,7 @@
 - Necessary double button push for entering delete mode [#173](https://github.com/hastic/hastic-grafana-app/issues/173)
 
 ### [0.2.7] - 2019-01-22
+
 #### Added
 - Help section to Analytics tab [#62](https://github.com/hastic/hastic-grafana-graph-panel/issues/62)
 - Different detectors (pattern / threshold) support [#111](https://github.com/hastic/hastic-grafana-graph-panel/issues/111), [#113](https://github.com/hastic/hastic-grafana-graph-panel/issues/113)
