@@ -53,10 +53,24 @@ There are two types of analytic units: patterns and basic threshold.
     - ![image](https://user-images.githubusercontent.com/22073083/46791921-ca4b3300-cd4a-11e8-8569-f1d698ac7503.png)
  this icon means that the anomaly was marked by the user
 
-- To `unlabel` or `delete` specific segments from the graph you need to:
+## Unlabeling and deleting segments
+- `Unlabeling` segments means the you simply remove specific segments from display, without triggering the `learning` process for hastic.
+To `unlabel` specific segments from the graph you need to:
+    - Enter `labeling` mode (described above)
+    - Pressing the `U` key on your keyboard will enable ![image](https://user-images.githubusercontent.com/22073083/53336191-a578e600-390e-11e9-96f6-2886bb765f46.png) (unlabeling) mode
+    - Hold down `Ctrl` button on Windows or `Cmd` on Mac and drag the cursor while holding down `left mouse button` to mark segments for unlabeling.
+    - Unlabeled segments should disappear
+    - Click the button with the ![image](https://user-images.githubusercontent.com/22073083/52721912-b4c96c80-2fbb-11e9-8c88-bbf9a7f510fe.png) (chart) icon to apply changes and exit unlabeling mode.
+
+
+- `Deleting` segments means the you remove specific segments from display, and force Hastic to start `learning` process. Hastic will take deleted segments into account and avoid detection of similar patterns.
+To delete specific segments you need to:
     - Enter `labeling` mode (described above)
     - Pressing the `D` key on your keyboard will enable ![image](https://user-images.githubusercontent.com/22073083/52722880-8a78ae80-2fbd-11e9-92bd-8cdef75a1e0a.png) (deleting) mode
-    
+    - Hold down `Ctrl` button on Windows or `Cmd` on Mac and drag the cursor while holding down `left mouse button` to label segments for deletion.
+    - Deleted segments will change color to chosen `Deleted color` and will have thick black borders around them:
+![image](https://user-images.githubusercontent.com/22073083/53336610-d9084000-390f-11e9-8b5d-8f25a2e9f18e.png)
 
-    - Hold down `Ctrl` button on Windows or `Cmd` on Mac and drag the cursor while holding down `left mouse button` to label patterns for deletion.
-    - Click the button with the ![image](https://user-images.githubusercontent.com/22073083/52721912-b4c96c80-2fbb-11e9-8c88-bbf9a7f510fe.png) (chart) icon to apply changes and exit labeling/deletion mode.
+    - Click the button with the ![image](https://user-images.githubusercontent.com/22073083/52721912-b4c96c80-2fbb-11e9-8c88-bbf9a7f510fe.png) (chart) icon to apply changes and exit deleting mode.
+    - Hastic will now start learning process.
+
