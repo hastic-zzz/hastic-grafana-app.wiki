@@ -72,5 +72,5 @@ To delete specific segments you need to:
 ![image](https://user-images.githubusercontent.com/22073083/53336610-d9084000-390f-11e9-8b5d-8f25a2e9f18e.png)
 
     - Click the button with the ![image](https://user-images.githubusercontent.com/22073083/52721912-b4c96c80-2fbb-11e9-8c88-bbf9a7f510fe.png) (chart) icon to apply changes and exit deleting mode.
-    - Hastic will now start learning process.
+    - Hastic will now start learning again, based on updated segments list.
 
