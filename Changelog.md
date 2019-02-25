@@ -6,6 +6,7 @@
 #### Fixed
 - Panel doesn't work at relative path [#135](https://github.com/hastic/hastic-grafana-app/issues/135) 
 - Labeled segment is created on deletion [#184](https://github.com/hastic/hastic-grafana-app/issues/184)
+- Hastic URL doesn't update [#172](https://github.com/hastic/hastic-grafana-app/issues/172)
 
 #### Changed
 - Rename to `corpglory-hastic-app` [#178](https://github.com/hastic/hastic-grafana-app/issues/178)
