@@ -12,12 +12,12 @@ cd $GRAFANA_PATH/data/plugins
 
 - Clone the repository
 ```
-git clone https://github.com/hastic/hastic-grafana-graph-panel.git
+git clone https://github.com/hastic/hastic-grafana-app.git
 ```
 
-- Navigate to /hastic-grafana-graph-panel directory
+- Navigate to /hastic-grafana-app directory
 ```
-cd $GRAFANA_PATH/data/plugins/hastic-grafana-graph-panel
+cd $GRAFANA_PATH/data/plugins/hastic-grafana-app
 ```
 
 - Install necessary dependencies
@@ -25,7 +25,7 @@ cd $GRAFANA_PATH/data/plugins/hastic-grafana-graph-panel
 npm install
 ```
 
-- Build hastic graph panel
+- Build hastic grafana app
 ```
 npm run build
 ```
