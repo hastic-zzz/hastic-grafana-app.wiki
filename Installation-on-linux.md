@@ -4,12 +4,12 @@
 
 - Download hastic graph panel
 ```
-wget https://github.com/hastic/hastic-grafana-app/releases/download/0.2.8/hastic-grafana-app-0.2.8.tar.gz
+wget https://github.com/hastic/hastic-grafana-app/releases/download/0.3.0/corpglory-hastic-app-0.3.0.tar.gz
 ```
 
 - Unpack downloaded files
 ```
-tar -zxvf hastic-grafana-app-0.2.8.tar.gz
+tar -zxvf corpglory-hastic-app-0.3.0.tar.gz
 ```
 
 - Restart grafana-server
