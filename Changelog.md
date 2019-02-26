@@ -14,6 +14,8 @@
 - Rename to `corpglory-hastic-app` [#178](https://github.com/hastic/hastic-grafana-app/issues/178)
 - Change deleted segment color to #00f0ff [#181](https://github.com/hastic/hastic-grafana-app/issues/181)
 - Always show deleted segments [#183](https://github.com/hastic/hastic-grafana-app/issues/183)
+- Change help section in analytic tab [#194](https://github.com/hastic/hastic-grafana-app/pull/194)
+- Minor css changes [#192](https://github.com/hastic/hastic-grafana-app/issues/192)
 
 ### [0.2.8] - 2019-02-11
 #### Added
