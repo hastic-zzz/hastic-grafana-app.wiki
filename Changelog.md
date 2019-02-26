@@ -1,4 +1,4 @@
-### [0.3.0] - Not yet released
+### [0.3.0] - 2019-02-26
 #### Added
 - Choose deleted segment color [#182](https://github.com/hastic/hastic-grafana-app/issues/182) 
 - Unlabeled segments [#187](https://github.com/hastic/hastic-grafana-app/issues/187) 
