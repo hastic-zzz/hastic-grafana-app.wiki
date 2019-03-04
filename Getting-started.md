@@ -40,4 +40,4 @@ choose `Server` access type
 Read next: [Analytic Units](https://github.com/hastic/hastic-grafana-app/wiki/Analytic-units)
 
 
-Please note that Hastic-Grafana-app won't use Grafana`s saving mechanism from v0.3.0(?), [learn more why](https://github.com/hastic/hastic-grafana-graph-panel/wiki/State-persistence).
+Please note that Hastic-Grafana-app won't use Grafana`s saving mechanism from v0.3.2(?), [learn more why](https://github.com/hastic/hastic-grafana-graph-panel/wiki/State-persistence).
