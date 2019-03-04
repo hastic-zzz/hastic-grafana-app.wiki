@@ -6,6 +6,10 @@
 ![image](https://user-images.githubusercontent.com/22073083/53750634-5c4f0600-3ebb-11e9-9ee0-fd60fd5f640d.png)
 
 - Create `Hastic Datasource`
+  - If you need queries to go to Hastic from the browser:
+choose `Browser` access type
+  - If you need queries to go to Hastic from grafana as a proxy:
+choose `Server` access type
 
 [screenshot]
 
@@ -36,4 +40,4 @@
 Read next: [Analytic Units](https://github.com/hastic/hastic-grafana-app/wiki/Analytic-units)
 
 
-Please note that hastic-panel won't use Grafana`s saving mechanism from v0.3.0(?), [learn more why](https://github.com/hastic/hastic-grafana-graph-panel/wiki/State-persistence).
+Please note that Hastic-Grafana-app won't use Grafana`s saving mechanism from v0.3.0(?), [learn more why](https://github.com/hastic/hastic-grafana-graph-panel/wiki/State-persistence).
