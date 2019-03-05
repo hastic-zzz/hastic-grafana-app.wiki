@@ -1,5 +1,6 @@
 ### Installation
 * [Linux](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Installation-on-linux)
+* [Grafana in Docker](https://github.com/hastic/hastic-grafana-app/wiki/Installation-to-Grafana-in-Docker)
 * [From source](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Installation-from-source)
 
 ### Usage
