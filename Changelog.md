@@ -1,7 +1,7 @@
 ### [0.3.1] - 2019-03-05
 #### Added
 - Hastic datasource [#120](https://github.com/hastic/hastic-grafana-app/issues/120)
-- .zip release [#201](https://github.com/hastic/hastic-grafana-app/issues/201)
+- .zip release [#201](https://github.com/hastic/hastic-grafana-app/issues/201), thanks [@deniszh](https://github.com/deniszh)
 
 #### Fixed
 - Hastic doesn't work with Grafana behind https [#150](https://github.com/hastic/hastic-grafana-app/issues/150)
