@@ -31,7 +31,7 @@ choose `Server` access type
 
 - Navigate to `Analytics` tab. Choose your prefered Hastic-Datasource
 
-![image](https://user-images.githubusercontent.com/1989898/53812085-c58e5200-3f6b-11e9-9e12-f59a3d77c0f0.png)
+![image](https://user-images.githubusercontent.com/1989898/53812142-ec4c8880-3f6b-11e9-8e9b-66eccf6db09b.png)
 
 - Navigate to `Metrics` tab. Set metrics. Only one metric supported
 
