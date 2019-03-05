@@ -29,7 +29,7 @@ choose `Server` access type
 
 ![image](https://user-images.githubusercontent.com/22073083/52334395-a2c25980-2a10-11e9-8789-9fb44fc3098b.png)
 
-- Navigate to `Analytics` tab. Choose your prefered Hastic-Datasource
+- Navigate to `Analytics` tab. Choose your preferred Hastic-Datasource
 
 ![image](https://user-images.githubusercontent.com/1989898/53812142-ec4c8880-3f6b-11e9-8e9b-66eccf6db09b.png)
 
