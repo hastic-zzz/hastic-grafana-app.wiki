@@ -6,17 +6,17 @@
 ![image](https://user-images.githubusercontent.com/22073083/53750634-5c4f0600-3ebb-11e9-9ee0-fd60fd5f640d.png)
 
 - Create `Hastic Datasource`
+
+![image](https://user-images.githubusercontent.com/1989898/53804014-6cb4be80-3f57-11e9-9b33-9e80dc6ab44d.png)
+
+- Set up Hastic server URL in Hastic Datasource
   - If you need Hastic to get queried directly from the browser:
 choose `Browser` access type
   - If you need Hastic to get queried through Grafana as a proxy (e.g. when your Grafana instance is used with https):
 choose `Server` access type
 
-![image](https://user-images.githubusercontent.com/1989898/53804014-6cb4be80-3f57-11e9-9b33-9e80dc6ab44d.png)
-
-- Set up Hastic server URL in Hastic Datasource
-
-
 ![image](https://user-images.githubusercontent.com/1989898/53804036-7dfdcb00-3f57-11e9-9ed8-21dda36c86b9.png)
+
 - Create new dashboard in Grafana 
 
 ![image](https://user-images.githubusercontent.com/22073083/52334325-7575ab80-2a10-11e9-89df-0d8ec9d394b2.png)
