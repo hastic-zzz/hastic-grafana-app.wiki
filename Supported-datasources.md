@@ -5,4 +5,6 @@ List of currently supported datasources:
 - [PostgreSQL / TimescaleDB](https://www.timescale.com/)
 - [ElasticSearch](https://www.elastic.co/products/elasticsearch)
 
+It's support based on https://github.com/CorpGlory/grafana-datasource-kit 
+
 Please contact us at ping@corpglory.com with a letter if you want your datasource to be supported.
