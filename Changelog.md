@@ -1,3 +1,8 @@
+### [0.3.2] - not released yet
+#### Fixed
+- Errors from the beginning [#212](https://github.com/hastic/hastic-grafana-app/issues/212)
+- Hastic Info isn't updated on datasource switch [#205](https://github.com/hastic/hastic-grafana-app/issues/205)
+
 ### [0.3.1] - 2019-03-05
 #### Added
 - Hastic datasource [#120](https://github.com/hastic/hastic-grafana-app/issues/120)
