@@ -1,9 +1,9 @@
-## On linux
+## On Linux
 - Navigate to either: 
   - `<GRAFANA_PATH>/data/plugins` (when installed from tarball or source) 
   - or `/var/lib/grafana/plugins` (when installed from `.deb`/`.rpm` package)
 
-- Download hastic graph panel
+- Download hastic app
 ```
 wget https://github.com/hastic/hastic-grafana-app/releases/download/0.3.1/corpglory-hastic-app-0.3.1.tar.gz
 ```
