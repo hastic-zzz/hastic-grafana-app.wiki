@@ -1,4 +1,6 @@
-[hastic-server](https://github.com/hastic/hastic-server/wiki) should be up and running.
+- [Install](https://github.com/hastic/hastic-grafana-app/wiki/Installation) `hastic-grafana-app`
+
+**[hastic-server](https://github.com/hastic/hastic-server/wiki) should be up and running in order for hastic-grafana-app to work properly.**
 
 - Open Grafana
 - Navigate to `Configuration - Plugins`
