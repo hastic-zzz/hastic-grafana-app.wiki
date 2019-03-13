@@ -21,7 +21,7 @@ tar -zxvf corpglory-hastic-app-0.3.1.tar.gz
   - For grafana installed via Package Manager:
     - type in ```systemctl restart grafana-server```
 
-## To Grafana in Docker
+## Grafana in Docker
 You can install Hastic App to Grafana in Docker passing it as environment variable (as described in [Grafana docs](http://docs.grafana.org/installation/docker/#installing-plugins-from-other-sources))
 
 ```bash
