@@ -1,7 +1,7 @@
 ### [Installation](https://github.com/hastic/hastic-grafana-app/wiki/Installation)
 
 ### Usage
-* [Basics](https://github.com/hastic/hastic-grafana-app/wiki/Getting-started)
+* [Getting started](https://github.com/hastic/hastic-grafana-app/wiki/Getting-started)
 * [Analytic Units](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Analytic-units)
 * [Webhooks](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Webhooks)
 * [Supported datasources](https://github.com/hastic/hastic-grafana-app/wiki/Supported-datasources)
