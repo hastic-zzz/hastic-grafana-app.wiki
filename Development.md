@@ -38,10 +38,3 @@ npm run build
       ```$GRAFANA_PATH/bin/grafana-server```
   - For grafana installed via Package Manager:
     - type in ```systemctl restart grafana-server```
-
-## Build
-
-```
-npm install
-npm run build
-```
