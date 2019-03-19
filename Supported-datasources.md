@@ -1,5 +1,5 @@
 List of currently supported datasources:
-- [Influxdb](https://www.influxdata.com/)
+- [InfluxDB](https://www.influxdata.com/)
 - [Graphite](https://graphiteapp.org/)
 - [Prometheus](https://prometheus.io/)
 - [PostgreSQL / TimescaleDB](https://www.timescale.com/)
