@@ -4,8 +4,7 @@
 - Validate connection to hastic-server [#145](https://github.com/hastic/hastic-grafana-app/issues/145)
 
 #### Changed 
-- Synchronize data with server [#64](https://github.com/hastic/hastic-grafana-app/issues/64)
-- Leave only important part of panelUrl [#102](https://github.com/hastic/hastic-grafana-app/issues/102)
+- Synchronization with hastic-server [#64](https://github.com/hastic/hastic-grafana-app/issues/64)
 
 #### Fixed
 - Hastic datasource doesn't work with Grafana at sub-url [#227](https://github.com/hastic/hastic-grafana-app/issues/227)
@@ -13,7 +12,7 @@
 - Hastic Info isn't updated on datasource switch [#205](https://github.com/hastic/hastic-grafana-app/issues/205)
 - Missing statuses and updates on saving [#230](https://github.com/hastic/hastic-grafana-app/issues/230)
 - Hastic server at "" is not available [#166](https://github.com/hastic/hastic-grafana-app/issues/166)
-- Analytic units' fields are not saved to db [#240](https://github.com/hastic/hastic-grafana-app/issues/240)
+- Analytic units' fields are not persisted [#240](https://github.com/hastic/hastic-grafana-app/issues/240)
 - Error 500 should not set disconnect state [#229](https://github.com/hastic/hastic-grafana-app/issues/229)
 
 ### [0.3.1] - 2019-03-05
