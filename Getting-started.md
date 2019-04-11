@@ -12,6 +12,7 @@
 
 ![image](https://user-images.githubusercontent.com/1989898/54033699-10a3a180-41c6-11e9-9f9f-447f2f3c9e85.png)
 
+## Hastic datasource
 - Navigate to `Configuration - Data sources`
 
 ![image](https://user-images.githubusercontent.com/22073083/53750634-5c4f0600-3ebb-11e9-9ee0-fd60fd5f640d.png)
