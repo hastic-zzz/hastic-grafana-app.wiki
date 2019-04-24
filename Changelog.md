@@ -1,4 +1,11 @@
-### [0.3.2] - not released yet
+### [0.3.3] - not released yet
+#### Added
+- Detection in selected time range [#235](https://github.com/hastic/hastic-grafana-app/issues/235)
+
+#### Fixed
+- Can't use default datasource [#253](https://github.com/hastic/hastic-grafana-app/issues/253)
+
+### [0.3.2] - 2019-04-08
 
 #### Added
 - Validate connection to hastic-server [#145](https://github.com/hastic/hastic-grafana-app/issues/145)
