@@ -5,12 +5,12 @@
 
 - Download hastic app
 ```
-wget https://github.com/hastic/hastic-grafana-app/releases/download/0.3.2/corpglory-hastic-app-0.3.2.tar.gz
+wget https://github.com/hastic/hastic-grafana-app/releases/download/0.3.3/corpglory-hastic-app-0.3.3.tar.gz
 ```
 
 - Unpack downloaded files
 ```
-tar -zxvf corpglory-hastic-app-0.3.2.tar.gz
+tar -zxvf corpglory-hastic-app-0.3.3.tar.gz
 ```
 
 - Restart grafana-server
@@ -27,6 +27,6 @@ You can install Hastic App to Grafana in Docker passing it as environment variab
 ```bash
 docker run \
   -p 3000:3000 \
-  -e "GF_INSTALL_PLUGINS=https://github.com/hastic/hastic-grafana-app/releases/download/0.3.2/corpglory-hastic-app-0.3.2.zip;corpglory-hastic-app" \
+  -e "GF_INSTALL_PLUGINS=https://github.com/hastic/hastic-grafana-app/releases/download/0.3.3/corpglory-hastic-app-0.3.3.zip;corpglory-hastic-app" \
   grafana/grafana
 ```
