@@ -74,3 +74,10 @@ To delete specific segments you need to:
     - Click the button with the ![image](https://user-images.githubusercontent.com/22073083/52721912-b4c96c80-2fbb-11e9-8c88-bbf9a7f510fe.png) (chart) icon to apply changes and exit deleting mode.
     - Hastic will now start learning again, based on updated segments list.
 
+## Inspecting
+
+Each analytic unit has `Inspect` mode. It shows detection progress on the current timerange. 
+`Inspect` button becomes available after learning. Plot parts become highlighted with detection statuses when analytic unit is in `Inspect` mode.
+![image](https://user-images.githubusercontent.com/1989898/56644944-63a5bb00-6685-11e9-8bbb-b4e76b1a4b97.png)
+Only one analytic unit at a time is supported.
+
