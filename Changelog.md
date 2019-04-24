@@ -1,6 +1,6 @@
 ### [0.3.3] - not released yet
 #### Added
-- Detection in selected time range [#235](https://github.com/hastic/hastic-grafana-app/issues/235)
+- Detection in selected time range (+ inspector mode) [#235](https://github.com/hastic/hastic-grafana-app/issues/235)
 
 #### Fixed
 - Can't use default datasource [#253](https://github.com/hastic/hastic-grafana-app/issues/253)
