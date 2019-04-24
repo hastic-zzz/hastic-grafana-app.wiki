@@ -1,4 +1,4 @@
-### [0.3.3] - not released yet
+### [0.3.3] - 2019-04-24
 #### Added
 - Detection in selected time range (+ inspection mode) [#235](https://github.com/hastic/hastic-grafana-app/issues/235)
 
