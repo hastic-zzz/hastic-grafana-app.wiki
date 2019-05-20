@@ -5,7 +5,7 @@
 - UI for anomaly detector configuration [#270](https://github.com/hastic/hastic-grafana-app/issues/270)
 - Labeling for anomalies [#281](https://github.com/hastic/hastic-grafana-app/issues/281)
 - HSR for anomaly analytic unit [#302](https://github.com/hastic/hastic-grafana-app/issues/302)
-- UI improvements [#310](https://github.com/hastic/hastic-grafana-app/pull/310)
+- Save and cancel buttons for analytic units [#310](https://github.com/hastic/hastic-grafana-app/pull/310)
 
 #### Fixed
 - Thresholds error: from is NaN [#277](https://github.com/hastic/hastic-grafana-app/pull/277)
