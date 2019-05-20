@@ -1,4 +1,4 @@
-### [0.3.4] - not released yet
+### [0.3.4] - 2019-05-20
 #### Added
 - HSR: Hastic signal representation [#258](https://github.com/hastic/hastic-grafana-app/issues/258)
 - HSR in Inspect mode [#279](https://github.com/hastic/hastic-grafana-app/issues/279)
