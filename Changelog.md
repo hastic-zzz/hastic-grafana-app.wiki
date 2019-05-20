@@ -1,3 +1,26 @@
+### [0.3.4] - not released yet
+#### Added
+- HSR: Hastic signal representation [#258](https://github.com/hastic/hastic-grafana-app/issues/258)
+- HSR in Inspect mode [#279](https://github.com/hastic/hastic-grafana-app/issues/279)
+- UI for anomaly detector configuration [#270](https://github.com/hastic/hastic-grafana-app/issues/270)
+- Labeling for anomalies [#281](https://github.com/hastic/hastic-grafana-app/issues/281)
+- HSR for anomaly analytic unit [#302](https://github.com/hastic/hastic-grafana-app/issues/302)
+- UI improvements [#310](https://github.com/hastic/hastic-grafana-app/pull/310)
+
+#### Fixed
+- Thresholds error: from is NaN [#277](https://github.com/hastic/hastic-grafana-app/pull/277)
+- Broken Detect button in Threshold / Anomaly analytic units [#283](https://github.com/hastic/hastic-grafana-app/issues/283)
+- Color picker is broken [#275](https://github.com/hastic/hastic-grafana-app/issues/275)
+- Confusing Save / Label / Apply / Detect buttons [#280](https://github.com/hastic/hastic-grafana-app/issues/280)
+- HSR is not updated when anomaly analytic unit options are changed [#292](https://github.com/hastic/hastic-grafana-app/issues/292)
+- Seasonality checkbox is disabled on clearing seasonality period input [#304](https://github.com/hastic/hastic-grafana-app/pull/304)
+- Missing detections on a bigger zoom [#269](https://github.com/hastic/hastic-grafana-app/issues/269)
+
+#### Changed
+- Optional HSR [#273](https://github.com/hastic/hastic-grafana-app/issues/273)
+- "Add analytic unit" button style [#285](https://github.com/hastic/hastic-grafana-app/issues/285)
+- Anomaly analytic unit: fetch confidence bounds from server [#306](https://github.com/hastic/hastic-grafana-app/issues/306)
+
 ### [0.3.3] - 2019-04-24
 #### Added
 - Detection in selected time range (+ inspection mode) [#235](https://github.com/hastic/hastic-grafana-app/issues/235)
