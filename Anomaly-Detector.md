@@ -1,26 +1,28 @@
 ## Basic Case
-Anomaly detection based on outliers from bounds
+Anomaly detection based on confidence bounds
 1) Create Ananlytic Unit
 ![](https://user-images.githubusercontent.com/5675912/58046507-31855d00-7b4e-11e9-94eb-c8b4e0fb3567.png)
 2) Choose detector type (Detector Type -> anomaly)
 ![](https://user-images.githubusercontent.com/5675912/58046548-4bbf3b00-7b4e-11e9-8ef1-d71be97ee62c.png)
 3) Click `Create`
 ![](https://user-images.githubusercontent.com/5675912/58046580-6a253680-7b4e-11e9-8e06-df0ebac0ddc8.png))
-4) Enable HSR (Hastic Signal Representaion) to view which data come to Hastic (note that resolution (points on one time unit) of data depends on time range which was setted when you create analytic unit)
+4) Enable `Inspect` mode to see HSR (Hastic Signal Representaion) -- data that comes to Hastic server
+Note: aggregation resolution (points on one time unit) of data depends on time range which is set when you create analytic unit
 ![](https://user-images.githubusercontent.com/5675912/58046877-3ac2f980-7b4f-11e9-9bfe-b3b7d095d037.png)
-5) Related curves will show on graph: HSR, Upper and Lower bounds (bounds is HSR plus/minus value of Confidence)
+5) Related curves will be shown on the graph: HSR, Upper and Lower bounds (bounds are smoothed HSR plus/minus value of Confidence)
 ![](https://user-images.githubusercontent.com/5675912/58047009-9f7e5400-7b4f-11e9-8699-94c3a664802d.png)
-6) To change bounds of "normal" metric behavior you can via changing "Confidence". Click to field [5], change value (here we change confidence to 20% CPU usage) and click "Save" button [6].
+6) To change bounds of "normal" metric behavior you can change `Confidence` value. Click to field [5], change value (here we change confidence to 20% CPU usage) and click `Save` button [6].
 ![](https://user-images.githubusercontent.com/5675912/58047076-db191e00-7b4f-11e9-8a34-dfc4c5e97019.png)
-7) bounds minimized and we got some "anomaly" data
+7) Bounds are minimized and we got some "anomaly" data
 ![](https://user-images.githubusercontent.com/5675912/58047113-fc7a0a00-7b4f-11e9-81eb-fd4e4b0ea829.png)
-8) To change factor for data smoothing (used exponential smoothing) change `Alpha` value [7] and save unit [8]
+8) Change `Alpha` value [7] to make bounds more or less smoothed and save unit [8]
+Note: `Alpha` takes value from 0 to 1
 ![](https://user-images.githubusercontent.com/5675912/58047154-11569d80-7b50-11e9-8334-034f93c779f6.png)
 9) more "alpha" - more sharp bounds
 ![](https://user-images.githubusercontent.com/5675912/58047257-6b576300-7b50-11e9-93ff-9d5c247c51f7.png)
 10) less "alpha" - less sharp bounds
 ![](https://user-images.githubusercontent.com/5675912/58047358-c426fb80-7b50-11e9-82e7-4aee87b6245b.png)
-11) To get detecions click "Detect" button and Hastic find segments where metric out of bounds
+11) Click `Detect` button to get detections (Hastic will find segments which are out of bounds)
 ![](https://user-images.githubusercontent.com/5675912/58047829-c89fe400-7b51-11e9-9334-3ee60d771a62.png)
 
 ## Seasonal data
