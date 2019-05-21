@@ -1,6 +1,5 @@
 ## Basic Case
-Anomaly detection based on confidence bounds
-1) Create Ananlytic Unit
+1) Create Analytic Unit
 ![](https://user-images.githubusercontent.com/5675912/58046507-31855d00-7b4e-11e9-94eb-c8b4e0fb3567.png)
 2) Choose detector type (Detector Type -> anomaly)
 ![](https://user-images.githubusercontent.com/5675912/58046548-4bbf3b00-7b4e-11e9-8ef1-d71be97ee62c.png)
