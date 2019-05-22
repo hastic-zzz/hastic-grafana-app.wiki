@@ -26,22 +26,22 @@ Note: `Alpha` takes value from 0 to 1
 
 ## Seasonal data
 
-1) You might have repeated metric's behavior. For expamle peaks every 24 hours on graph
+1) You might have seasonality in your metric. For example, peaks every 24 hours
 ![](https://user-images.githubusercontent.com/5675912/58048167-c7bb8200-7b52-11e9-9f8a-fcc567a7a6e4.png)
-2) For our settings (0.2 Confidenc and 0.3 alpha) this is anomaly
+2) For our settings (`Confidence`: 0.2, `Alpha`: 0.3) this is anomaly
 ![](https://user-images.githubusercontent.com/5675912/58048196-db66e880-7b52-11e9-974b-2b8f681377e8.png)
-3) To label that it is normal behavior click "Seasonality" [1]
+3) Click `Seasonality` [1] to label that it is normal behavior 
 ![](https://user-images.githubusercontent.com/5675912/58048380-4a444180-7b53-11e9-958d-2f5aaf356c02.png)
-4) set season length to 24 hours [2 and 3] and save unit [4]
+4) Set season length to 24 hours [2 and 3] and save unit [4]
 ![](https://user-images.githubusercontent.com/5675912/58048705-db1b1d00-7b53-11e9-8972-71a3f88f2cbe.png)
-5) To label which segment of data is repeated click "Label" button [5]
+5) Click `Label` button [5] to label which segment of data is repeated 
 ![](https://user-images.githubusercontent.com/5675912/58048764-fd149f80-7b53-11e9-9178-4fe9e4dfc811.png)
-6) Label segment via Ctrl+Left Mouse
+6) Label segment via `Ctrl+Left Mouse`
 ![](https://user-images.githubusercontent.com/5675912/58048801-19184100-7b54-11e9-9ec6-3e63a382c2e2.png)
-7) Click "Detect" button to show bounds with your repeated segment and new detections
+7) Click `Detect` button to show bounds with your repeated segment and new detections
 ![](https://user-images.githubusercontent.com/5675912/58048765-fede6300-7b53-11e9-8234-5dc49295e5b7.png)
 8) Segment will repeated every 24h and become non-anomaly
 ![](https://user-images.githubusercontent.com/5675912/58048900-495fdf80-7b54-11e9-9062-7744b2e29403.png)
 ![](https://user-images.githubusercontent.com/5675912/58048914-541a7480-7b54-11e9-82ea-debeb0f2b120.png)
-9) Also you can label another segment and it will also repeated every 24h
+9) Also, you can label another segment and it will be also repeated every 24h
 ![](https://user-images.githubusercontent.com/5675912/58048997-78765100-7b54-11e9-969c-f93a78aa9547.png)
