@@ -11,7 +11,7 @@
 
 #### Changed
 - Fill confidence interval [#322](https://github.com/hastic/hastic-grafana-app/issues/322)
-- Confusing Save / Detect buttons [#321](https://github.com/hastic/hastic-grafana-app/issues/321)
+- Make `Save` button save segments [#321](https://github.com/hastic/hastic-grafana-app/issues/321)
 - Make `Analytics` tab UI identical to `Metrics` tab [#282](https://github.com/hastic/hastic-grafana-app/issues/282)
 - Split analytic unit view for Grafana 5.x and 6.x [#282](https://github.com/hastic/hastic-grafana-app/issues/282)
 
