@@ -1,4 +1,4 @@
-### [0.3.5] - not released yet
+### [0.3.5] - 2019-06-04
 #### Added
 - Grafana 6 support [#318](https://github.com/hastic/hastic-grafana-app/issues/318)
 - Analytic unit collapsing [#282](https://github.com/hastic/hastic-grafana-app/issues/282)
