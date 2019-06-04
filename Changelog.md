@@ -1,3 +1,20 @@
+### [0.3.5] - not released yet
+#### Added
+- Grafana 6 support [#318](https://github.com/hastic/hastic-grafana-app/issues/318)
+- Analytic unit collapsing [#282](https://github.com/hastic/hastic-grafana-app/issues/282)
+
+#### Fixed
+- Grafana 6: this._newAnalyticUnit is undefined [#324](https://github.com/hastic/hastic-grafana-app/issues/324)
+- Hidden analytic units in tooltip [#239](https://github.com/hastic/hastic-grafana-app/issues/239)
+- HSR is shown in future [#317](https://github.com/hastic/hastic-grafana-app/issues/317)
+- Double legend and tooltip for HSR [#316](https://github.com/hastic/hastic-grafana-app/issues/316)
+
+#### Changed
+- Fill confidence interval [#322](https://github.com/hastic/hastic-grafana-app/issues/322)
+- Confusing Save / Detect buttons [#321](https://github.com/hastic/hastic-grafana-app/issues/321)
+- Make `Analytics` tab UI identical to `Metrics` tab [#282](https://github.com/hastic/hastic-grafana-app/issues/282)
+- Split analytic unit view for Grafana 5.x and 6.x [#282](https://github.com/hastic/hastic-grafana-app/issues/282)
+
 ### [0.3.4] - 2019-05-20
 #### Added
 - HSR: Hastic signal representation [#258](https://github.com/hastic/hastic-grafana-app/issues/258)
