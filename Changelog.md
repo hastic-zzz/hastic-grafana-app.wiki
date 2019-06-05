@@ -1,4 +1,4 @@
-### [0.3.5.1] - 2019-06-05
+### [0.3.5-1] - 2019-06-05
 #### Fixed
 - Grafana 5.x: analytic unit missing create button [#335](https://github.com/hastic/hastic-grafana-app/issues/335)
 
