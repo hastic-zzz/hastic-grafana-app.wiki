@@ -1,3 +1,11 @@
+### [0.3.6] - not released yet
+#### Added
+- Show "Browser access type is not supported" message [#345](https://github.com/hastic/hastic-grafana-app/issues/345)
+
+#### Changed 
+- Change Inspect icon [#351](https://github.com/hastic/hastic-grafana-app/issues/351)
+- Create / add labels [#342](https://github.com/hastic/hastic-grafana-app/issues/342)
+
 ### [0.3.5-1] - 2019-06-05
 #### Fixed
 - Grafana 5.x: analytic unit missing create button [#335](https://github.com/hastic/hastic-grafana-app/issues/335)
