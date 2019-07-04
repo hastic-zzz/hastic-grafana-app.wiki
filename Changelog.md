@@ -5,6 +5,7 @@
 #### Changed 
 - Inspect icon [#351](https://github.com/hastic/hastic-grafana-app/issues/351)
 - Create / add labels [#342](https://github.com/hastic/hastic-grafana-app/issues/342)
+- Detect / Save buttons -> Apply [#347](https://github.com/hastic/hastic-grafana-app/issues/347)
 
 ### [0.3.5-1] - 2019-06-05
 #### Fixed
