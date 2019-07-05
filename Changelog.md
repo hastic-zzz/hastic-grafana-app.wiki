@@ -1,4 +1,4 @@
-### [0.3.6] - not released yet
+### [0.3.6] - 2019-07-04
 #### Added
 - Show "Browser access type is not supported" message [#345](https://github.com/hastic/hastic-grafana-app/issues/345)
 
