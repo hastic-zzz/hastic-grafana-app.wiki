@@ -1,6 +1,7 @@
-### [0.4.0] - not released yet
+### [0.3.7] - not released yet
 #### Added
 - Anomaly analytic unit: tooltip for Alpha / Confidence [#313](https://github.com/hastic/hastic-grafana-app/issues/313)
+- Threshold line [#315](https://github.com/hastic/hastic-grafana-app/issues/315)
 
 #### Changed
 - Anomaly detector bounds switch: disabling to enabling [#358](https://github.com/hastic/hastic-grafana-app/issues/358)
