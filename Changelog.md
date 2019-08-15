@@ -5,6 +5,11 @@
 
 #### Changed
 - Anomaly detector bounds switch: disabling to enabling [#358](https://github.com/hastic/hastic-grafana-app/issues/358)
+- Add spaces in create analytic unit button [#365](https://github.com/hastic/hastic-grafana-app/issues/365)
+
+#### Fixed
+- Error: can't read property 'type' of undefined [#353](https://github.com/hastic/hastic-grafana-app/issues/353)
+- Handle HTTP 504 error [#366](https://github.com/hastic/hastic-grafana-app/issues/366)
 
 ### [0.3.6] - 2019-07-04
 #### Added
