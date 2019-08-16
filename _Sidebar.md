@@ -9,5 +9,6 @@
 
 ### Development
 
+* [Hastic Info tab](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Hastic-Info-tab)
 * [Development](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Development)
 * [Changelog](https://github.com/hastic/hastic-grafana-graph-panel/wiki/Changelog)
