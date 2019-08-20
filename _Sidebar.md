@@ -4,6 +4,7 @@
 * [Getting started](https://github.com/hastic/hastic-grafana-app/wiki/Getting-started)
 * [Pattern types](https://github.com/hastic/hastic-grafana-app/wiki/Pattern-types)
 * [Analytic Units](https://github.com/hastic/hastic-grafana-app/wiki/Analytic-units)
+  * [Anomaly Analytic Unit](https://github.com/hastic/hastic-grafana-app/wiki/Anomaly-Detector)
 * [Webhooks](https://github.com/hastic/hastic-grafana-app/wiki/Webhooks)
 * [Supported datasources](https://github.com/hastic/hastic-grafana-app/wiki/Supported-datasources)
 
