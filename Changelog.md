@@ -1,4 +1,4 @@
-### [0.3.7] - not released yet
+### [0.3.7] - 2019-10-07
 #### Added
 - Anomaly analytic unit: tooltip for Alpha / Confidence [#313](https://github.com/hastic/hastic-grafana-app/issues/313)
 - Threshold line [#315](https://github.com/hastic/hastic-grafana-app/issues/315)
