@@ -79,5 +79,5 @@ To delete specific segments you need to:
 Each analytic unit has `Inspect` mode. It shows detection progress on the current timerange. 
 `Inspect` button becomes available after learning. Metric parts become underlined with detection statuses when analytic unit is in `Inspect` mode.
 ![image](https://user-images.githubusercontent.com/1989898/56644944-63a5bb00-6685-11e9-8bbb-b4e76b1a4b97.png)
-Note: you can `Inspect` only one analytic unit at a time.
+> Note: you can `Inspect` only one analytic unit at a time.
 
