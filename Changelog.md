@@ -6,10 +6,15 @@
 #### Changed
 - Anomaly detector bounds switch: disabling to enabling [#358](https://github.com/hastic/hastic-grafana-app/issues/358)
 - Add spaces in create analytic unit button [#365](https://github.com/hastic/hastic-grafana-app/issues/365)
+- Change segments icons in tooltip [#376](https://github.com/hastic/hastic-grafana-app/pull/376)
+- Tooltip for delete, save and detect [#341](https://github.com/hastic/hastic-grafana-app/issues/341)
+- "No connection" message on timeout [#370](https://github.com/hastic/hastic-grafana-app/issues/370)
 
 #### Fixed
 - Error: can't read property 'type' of undefined [#353](https://github.com/hastic/hastic-grafana-app/issues/353)
 - Handle HTTP 504 error [#366](https://github.com/hastic/hastic-grafana-app/issues/366)
+- Spaces in create analytic unit button [#365](https://github.com/hastic/hastic-grafana-app/issues/365)
+- Panels are not rendered without a refresh sometimes [#223](https://github.com/hastic/hastic-grafana-app/issues/223)
 
 ### [0.3.6] - 2019-07-04
 #### Added
