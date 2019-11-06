@@ -1,3 +1,11 @@
+### [0.3.8] - not released yet
+#### Changed
+- Single analytic unit in webhook image instead of multiple [#357](https://github.com/hastic/hastic-grafana-app/issues/357)
+- Segments icons in tooltip [#376](https://github.com/hastic/hastic-grafana-app/issues/376)
+
+#### Fixed
+- Error while saving analytic unit: this._datasourceRequest is undefined [#207](https://github.com/hastic/hastic-grafana-app/issues/207)
+
 ### [0.3.7] - 2019-10-07
 #### Added
 - Anomaly analytic unit: tooltip for Alpha / Confidence [#313](https://github.com/hastic/hastic-grafana-app/issues/313)
