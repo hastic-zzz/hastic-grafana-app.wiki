@@ -1,4 +1,4 @@
-### [0.3.8] - not released yet
+### [0.3.8] - 2019-11-07
 #### Changed
 - Single analytic unit in webhook image instead of multiple [#357](https://github.com/hastic/hastic-grafana-app/issues/357)
 - Segments icons in tooltip [#376](https://github.com/hastic/hastic-grafana-app/issues/376)
