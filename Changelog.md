@@ -1,3 +1,18 @@
+### [0.3.9] - not released yet
+#### Added
+- Import analytic units [#404](https://github.com/hastic/hastic-grafana-app/pull/404)
+- Export analytic units [#403](https://github.com/hastic/hastic-grafana-app/pull/403)
+
+#### Fixed
+- TypeError: Cannot read property 'isUp' of undefined [#398](https://github.com/hastic/hastic-grafana-app/issues/398)
+
+#### Changed
+- Do not disable "Apply" button when analytic unit in LEARNING state [#401](https://github.com/hastic/hastic-grafana-app/issues/401)
+- Do not show "Reconnect" button if hastic datasource is not selected [#413](https://github.com/hastic/hastic-grafana-app/issues/413)
+- Show status code and status text when hastic datasource is not available [#413](https://github.com/hastic/hastic-grafana-app/issues/413)
+- Show progress when reconnecting to hastic datasource [#412](https://github.com/hastic/hastic-grafana-app/issues/412)
+- Remove duplication of "reconnect to hastic server" button [#414](https://github.com/hastic/hastic-grafana-app/issues/414)
+
 ### [0.3.8] - 2019-11-07
 #### Changed
 - Single analytic unit in webhook image instead of multiple [#357](https://github.com/hastic/hastic-grafana-app/issues/357)
