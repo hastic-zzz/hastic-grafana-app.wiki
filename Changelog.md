@@ -1,4 +1,4 @@
-### [0.3.9] - not released yet
+### [0.3.9] - 03-06-2020
 #### Added
 - Import analytic units [#404](https://github.com/hastic/hastic-grafana-app/pull/404)
 - Export analytic units [#403](https://github.com/hastic/hastic-grafana-app/pull/403)
