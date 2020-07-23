@@ -1,3 +1,10 @@
+### [0.3.10] - not released yet
+#### Added
+- Grafana 7 support [#442](https://github.com/hastic/hastic-grafana-app/issues/442)
+
+#### Changed
+- Minor UI improvements: [#389](https://github.com/hastic/hastic-grafana-app/issues/389), [#423](https://github.com/hastic/hastic-grafana-app/issues/423)
+
 ### [0.3.9] - 03-06-2020
 #### Added
 - Import analytic units [#404](https://github.com/hastic/hastic-grafana-app/pull/404)
