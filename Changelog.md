@@ -1,4 +1,4 @@
-### [0.3.10] - not released yet
+### [0.4.0] - not released yet
 #### Added
 - Grafana 7 support [#442](https://github.com/hastic/hastic-grafana-app/issues/442)
 
