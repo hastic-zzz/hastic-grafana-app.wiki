@@ -8,4 +8,4 @@ Two main components: [hastic-server](https://github.com/hastic/hastic-server) an
 
 ## Which databases are supported?
 
-Support of databases(datasources) based on [grafana-datasource-kit](https://github.com/CorpGlory/grafana-datasource-kit). We are developers of the lib. 
+Support of databases(datasources) based on [@corpglory/tsdb-kit](https://github.com/CorpGlory/tsdb-kit). We are developers of the lib. 
