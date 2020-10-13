@@ -1,3 +1,8 @@
+### [0.5.0] - [not released yet]
+#### Fixed
+- Unavailable analytic units in Grafana 7.1+ [#450](https://github.com/hastic/hastic-grafana-app/issues/450)
+- Grafana 7.1+ legend displacement [#455](https://github.com/hastic/hastic-grafana-app/issues/455)
+
 ### [0.4.0] - 07-23-2020
 #### Added
 - Grafana 7 support [#442](https://github.com/hastic/hastic-grafana-app/issues/442)
