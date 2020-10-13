@@ -1,3 +1,6 @@
+## Prerequisites
+- Grafana 5.4+
+
 ## On Linux
 - Navigate to either: 
   - `<GRAFANA_PATH>/data/plugins` (when installed from tarball or source) 
