@@ -1,6 +1,6 @@
 ### [0.5.1] - not released yet
 #### Changed
-- Minor Grafana 7.x UI fixes [#464](https://github.com/hastic/hastic-grafana-app/pull/464)
+- Grafana 7.x UI updates [#464](https://github.com/hastic/hastic-grafana-app/pull/464)
 
 ### [0.5.0] - 10-14-2020
 #### Fixed
